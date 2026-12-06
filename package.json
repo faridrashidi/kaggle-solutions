@@ -28,5 +28,8 @@
     "volar-service-yaml": {
       "yaml-language-server": "1.22.0"
     }
+  },
+  "allowScripts": {
+    "fsevents": false
   }
 }
