@@ -1,5 +1,6 @@
 import { defineConfig, fontProviders } from "astro/config";
 import sitemap from "@astrojs/sitemap";
+import vibegarden from "vibegarden/vite";
 
 const site = process.env.SITE_URL ?? "https://kaggle.farid.one";
 
@@ -22,4 +23,7 @@ export default defineConfig({
     },
   ],
   integrations: [sitemap({ filter: (page) => !page.endsWith("/archive") })],
+  vite: {
+    plugins: [vibegarden()],
+  },
 });
